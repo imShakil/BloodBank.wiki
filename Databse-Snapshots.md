@@ -8,7 +8,7 @@ I tried to give some people within reply in the email. But right now, It's getti
 ![post snapshot](https://raw.githubusercontent.com/imShakil/BloodBank/master/Screenshot%20from%202020-09-24%2011-05-17.png)
 ![donors snapshot](https://raw.githubusercontent.com/imShakil/BloodBank/master/Screenshot%20from%202020-09-24%2011-10-40.png)
 
-****N.B****: I would recommend you to update database structure by yourself. This can be done by updating some code in [ProfileActivity.java](https://github.com/imShakil/BloodBank/blob/master/app/src/main/java/com/android/iunoob/bloodbank/activities/ProfileActivity.java) file. 
+****N.B****: I would recommend you to update the database structure by yourself. This can be done by updating some code in [ProfileActivity.java](https://github.com/imShakil/BloodBank/blob/master/app/src/main/java/com/android/iunoob/bloodbank/activities/ProfileActivity.java#L235) file. 
 
 
 Thanks!
